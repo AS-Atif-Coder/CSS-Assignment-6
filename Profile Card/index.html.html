@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .profile-card {
+            width: 320px;
+            background: #fff;
+            border-radius: 15px;
+            text-align: center;
+            padding: 25px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            transition: 0.4s;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .profile-card img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: center;
+            border: 4px solid #667eea;
+            margin-bottom: 15px;
+        }
+
+        .profile-card h2 {
+            font-size: 22px;
+            color: #333;
+        }
+
+        .profile-card h4 {
+            font-size: 14px;
+            color: #777;
+            margin-bottom: 15px;
+        }
+
+        .profile-card p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .social-links a {
+            display: inline-block;
+            margin: 0 8px;
+            color: #fff;
+            background: #667eea;
+            width: 40px;
+            height: 40px;
+            line-height: 40px;
+            border-radius: 50%;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #764ba2;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 25px;
+            background: #667eea;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #764ba2;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="Images/Profile pic.jpeg" alt="Profile Image";>
+        <h2>Muhammad Atif</h2>
+        <h4>Web Developer</h4>
+        <p>
+            Passionate front-end developer skilled in HTML, CSS, and JavaScript.
+            Always eager to learn new technologies.
+        </p>
+
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+
+        <a href="#" class="btn">View Profile</a>
+    </div>
+
+</body>
+</html>
